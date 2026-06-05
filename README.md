@@ -188,38 +188,6 @@ Because the loop never blocks with delay(), incoming packets are processed even 
 
 ---
 
-## Project Structure
-
-```
-morse-lora-radio/
-├── README.md
-├── firmware/
-│   └── morse_lora_radio/
-│       └── morse_lora_radio.ino
-└── hardware/
-    └── photos/
-        ├── device1_front.jpg
-        ├── device1_side.jpg
-        ├── device2_front.jpg
-        ├── device2_side.jpg
-        ├── tx_hello.jpg
-        └── rx_hello.jpg
-```
-
----
-
-## Author
-
-Ivan [surname]
-
----
-
-## License
-
-MIT License — free to use, modify and distribute.
-
----
-
 ## Code Explanation
 
 ### Libraries
